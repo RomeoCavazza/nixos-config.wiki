@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1800" height="1500" viewBox="0 0 1800 1500">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1689a6"/>
+    </marker>
+    <style>
+      .title { font: 700 34px DejaVu Sans, Arial, sans-serif; fill: #1f2937; }
+      .section { font: 700 19px DejaVu Sans, Arial, sans-serif; fill: #1689a6; }
+      .label { font: 500 16px DejaVu Sans, Arial, sans-serif; fill: #374151; }
+      .small { font: 500 14px DejaVu Sans, Arial, sans-serif; fill: #4b5563; }
+      .card { fill: #f1f6fb; stroke: #cfddeb; stroke-width: 1.5; }
+      .node { fill: #ffffff; stroke: #d6e3ef; stroke-width: 1; }
+      .badge { fill: #e8f2f8; stroke: #b8d5e5; stroke-width: 1; }
+      .flow { fill: none; stroke: #1689a6; stroke-width: 2; marker-end: url(#arrow); }
+      .flow-dash { fill: none; stroke: #1689a6; stroke-width: 2; stroke-dasharray: 8 8; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1800" height="1500" fill="#ffffff"/>
+  <text x="900" y="58" text-anchor="middle" class="title">NixOS Legion</text>
+
+  <!-- BOOT AND STORAGE -->
+  <rect x="550" y="80" width="700" height="440" rx="14" class="card"/>
+  <text x="570" y="110" class="section">Boot and Storage</text>
+
+  <!-- EFI -->
+  <text x="881" y="125" text-anchor="middle" class="small">EFI System Partition</text>
+  <path d="M 881 130 L 881 145" class="flow-dash"/>
+
+  <!-- Horizontal Branch Line -->
+  <path d="M 692 145 L 1070 145" class="flow-dash"/>
+
+  <!-- Linux Branch -->
+  <path d="M 692 145 L 692 200" class="flow"/>
+  
+  <path d="M 860 145 L 860 200" class="flow-dash"/>
+
+  <rect x="610" y="200" width="165" height="46" rx="10" class="badge"/>
+  <text x="692" y="227" text-anchor="middle" class="small">Secure Boot</text>
+  <text x="692" y="245" text-anchor="middle" class="small">Lanzaboote</text>
+
+  <rect x="800" y="200" width="120" height="46" rx="10" class="badge"/>
+  <text x="860" y="228" text-anchor="middle" class="small">TPM2</text>
+
+  <rect x="660" y="275" width="250" height="110" rx="12" class="node"/>
+  <image xlink:href="logo/luks.png" href="logo/luks.png" x="760" y="285" width="50" height="45" preserveAspectRatio="xMidYMid meet"/>
+  <text x="785" y="350" text-anchor="middle" class="label">LUKS2</text>
+  <text x="785" y="372" text-anchor="middle" class="small">encrypted disk</text>
+
+  <rect x="660" y="405" width="250" height="110" rx="12" class="node"/>
+  <image xlink:href="logo/disko.png" href="logo/disko.png" x="760" y="415" width="50" height="45" preserveAspectRatio="xMidYMid meet"/>
+  <text x="785" y="480" text-anchor="middle" class="label">disko / LVM</text>
+  <text x="785" y="502" text-anchor="middle" class="small">declarative layout</text>
+
+  <path d="M 692 246 C 705 270 720 278 745 275" class="flow"/>
+  <path d="M 860 246 C 840 275 825 280 805 275" class="flow-dash"/>
+  <path d="M 785 385 L 785 405" class="flow"/>
+
+  <!-- Windows Branch -->
+  <path d="M 1070 145 L 1070 200" class="flow"/>
+
+  <rect x="990" y="200" width="160" height="46" rx="10" class="badge"/>
+  <text x="1070" y="228" text-anchor="middle" class="small">Windows Bootloader</text>
+  
+  <rect x="990" y="275" width="160" height="110" rx="12" class="node"/>
+  <image xlink:href="logo/windows.png" href="logo/windows.png" x="1045" y="285" width="50" height="45" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1070" y="360" text-anchor="middle" class="label">Windows 11</text>
+  
+  <path d="M 1070 246 L 1070 275" class="flow"/>
+
+  <!-- NIXOS CENTRAL -->
+  <rect x="790" y="565" width="220" height="145" rx="14" class="node"/>
+  <image xlink:href="logo/nixos.png" href="logo/nixos.png" x="842" y="575" width="116" height="92" preserveAspectRatio="xMidYMid meet"/>
+  <text x="900" y="695" text-anchor="middle" class="label">NixOS / legion</text>
+  <path d="M 785 515 L 785 540 L 900 540 L 900 565" class="flow"/>
+
+  <!-- DESKTOP -->
+  <rect x="70" y="850" width="320" height="350" rx="14" class="card"/>
+  <text x="88" y="875" class="section">Desktop</text>
+  <rect x="90" y="930" width="130" height="110" rx="12" class="node"/>
+  <image xlink:href="logo/hyprland.png" href="logo/hyprland.png" x="130" y="948" width="50" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="155" y="1022" text-anchor="middle" class="label">Hyprland</text>
+  <rect x="235" y="930" width="130" height="110" rx="12" class="node"/>
+  <image xlink:href="logo/gnome.png" href="logo/gnome.png" x="255" y="953" width="90" height="42" preserveAspectRatio="xMidYMid meet"/>
+  <text x="300" y="1022" text-anchor="middle" class="label">GNOME</text>
+  <text x="228" y="1088" text-anchor="middle" class="small">GDM selects the session</text>
+  
+  <path d="M 790 637 C 550 637 230 720 230 850" class="flow"/>
+
+  <!-- SERVICES -->
+  <rect x="405" y="830" width="810" height="290" rx="14" class="card"/>
+  <text x="423" y="855" class="section">Services</text>
+
+  <rect x="425" y="905" width="120" height="125" rx="12" class="node"/>
+  <image xlink:href="logo/nginx.png" href="logo/nginx.png" x="455" y="922" width="60" height="68" preserveAspectRatio="xMidYMid meet"/>
+  <text x="485" y="1015" text-anchor="middle" class="label">nginx</text>
+
+  <rect x="555" y="905" width="120" height="125" rx="12" class="node"/>
+  <image xlink:href="logo/docker.png" href="logo/docker.png" x="580" y="930" width="70" height="55" preserveAspectRatio="xMidYMid meet"/>
+  <text x="615" y="1015" text-anchor="middle" class="label">Docker</text>
+
+  <rect x="685" y="905" width="120" height="125" rx="12" class="node"/>
+  <image xlink:href="logo/kvm.png" href="logo/kvm.png" x="713" y="924" width="64" height="64" preserveAspectRatio="xMidYMid meet"/>
+  <text x="745" y="1015" text-anchor="middle" class="label">libvirt / KVM</text>
+
+  <rect x="815" y="905" width="120" height="125" rx="12" class="node"/>
+  <image xlink:href="logo/ollama-dark.png" href="logo/ollama-dark.png" x="845" y="924" width="60" height="60" preserveAspectRatio="xMidYMid meet"/>
+  <text x="875" y="1015" text-anchor="middle" class="label">Ollama</text>
+
+  <rect x="945" y="905" width="120" height="125" rx="12" class="node"/>
+  <image xlink:href="logo/guix.png" href="logo/guix.png" x="975" y="924" width="60" height="60" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1005" y="1015" text-anchor="middle" class="label">Guix</text>
+
+  <rect x="1075" y="905" width="120" height="125" rx="12" class="node"/>
+  <image xlink:href="logo/gitlab.png" href="logo/gitlab.png" x="1105" y="924" width="60" height="60" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1135" y="1015" text-anchor="middle" class="label">GitLab</text>
+
+  <path d="M 900 710 C 900 760 810 780 810 830" class="flow"/>
+
+  <!-- OBSERVABILITY -->
+  <rect x="1230" y="820" width="330" height="440" rx="14" class="card"/>
+  <text x="1248" y="845" class="section">Observability</text>
+  <rect x="1262" y="900" width="125" height="125" rx="12" class="node"/>
+  <image xlink:href="logo/prometheus.png" href="logo/prometheus.png" x="1288" y="918" width="72" height="72" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1324" y="1012" text-anchor="middle" class="label">Prometheus</text>
+  <rect x="1405" y="900" width="125" height="125" rx="12" class="node"/>
+  <image xlink:href="logo/loki.png" href="logo/loki.png" x="1430" y="918" width="75" height="75" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1468" y="1012" text-anchor="middle" class="label">Loki</text>
+  <rect x="1328" y="1090" width="140" height="130" rx="12" class="node"/>
+  <image xlink:href="logo/graphana.png" href="logo/graphana.png" x="1362" y="1106" width="72" height="72" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1398" y="1202" text-anchor="middle" class="label">Grafana</text>
+  <path d="M 1324 1025 L 1372 1090" class="flow"/>
+  <path d="M 1468 1025 L 1424 1090" class="flow"/>
+  
+  <path d="M 1010 637 C 1200 637 1395 720 1395 820" class="flow"/>
+
+  <!-- BACKUP -->
+  <rect x="1575" y="850" width="160" height="500" rx="14" class="card"/>
+  <text x="1593" y="875" class="section">Backup</text>
+  <rect x="1598" y="920" width="115" height="110" rx="12" class="node"/>
+  <image xlink:href="logo/sops.png" href="logo/sops.png" x="1625" y="930" width="60" height="55" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1656" y="1005" text-anchor="middle" class="label">SOPS</text>
+  <text x="1656" y="1022" text-anchor="middle" class="small">Age</text>
+  <rect x="1598" y="1065" width="115" height="112" rx="12" class="node"/>
+  <image xlink:href="logo/restic.png" href="logo/restic.png" x="1623" y="1082" width="64" height="64" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1656" y="1162" text-anchor="middle" class="label">Restic</text>
+  <rect x="1598" y="1240" width="115" height="90" rx="12" class="node"/>
+  <image xlink:href="logo/backblaze.png" href="logo/backblaze.png" x="1622" y="1250" width="66" height="66" preserveAspectRatio="xMidYMid meet"/>
+  <text x="1656" y="1320" text-anchor="middle" class="label">B2</text>
+  <path d="M 1656 1030 L 1656 1065" class="flow"/>
+  <path d="M 1656 1177 L 1656 1240" class="flow"/>
+  
+  <path d="M 1010 637 C 1350 637 1655 720 1655 850" class="flow"/>
+</svg>
